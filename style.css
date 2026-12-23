@@ -21,6 +21,8 @@ h1 {
     color: #ff0000;
 }
 h2 {
+    font-size: 50px;
+    text-decoration: underline;
     color: #00ff2a;
 }
 
@@ -63,4 +65,8 @@ h5{
     color: #00ff2a;
     padding: 20px 20px;
     text-decoration: none;
+}
+
+.padd {
+    padding-left: 16px;
 }
